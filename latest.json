@@ -1,1 +1,8 @@
-{}
+{
+  "version": "2.0.0",
+  "notes": "A brand-new modern look, favourites (star any instrument), a full synth editor with LFOs, envelopes, portamento, a sidechain pump and your own saved presets, 12 new EDM and 80s synths, a more magical visualizer, and automatic updates.",
+  "update": "https://github.com/koderking25/pocketverse-updates/releases/download/v2.0.0/Pocketverse-Update-2.0.0.pkg",
+  "updateSha256": "cad2e916b0f517de2c3c2b40993fbe911dd6d49053e91d89c16c209fabe9c04c",
+  "updateSize": 45425282,
+  "installer": "https://github.com/koderking25/pocketverse-updates/releases/download/installer/Pocketverse-Installer.pkg"
+}
