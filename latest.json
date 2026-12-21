@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
-  "notes": "A brand-new modern look, favourites (star any instrument), a full synth editor with LFOs, envelopes, portamento, a sidechain pump and your own saved presets, 12 new EDM and 80s synths, a more magical visualizer, and automatic updates.",
-  "update": "https://github.com/koderking25/pocketverse-updates/releases/download/v2.0.0/Pocketverse-Update-2.0.0.pkg",
-  "updateSha256": "cad2e916b0f517de2c3c2b40993fbe911dd6d49053e91d89c16c209fabe9c04c",
-  "updateSize": 45425282,
+  "version": "2.1.0",
+  "notes": "Pocketverse 2.1: a Vital-style synth with wave morph and warps, a mod matrix with macros, 4 LFOs, a second filter, an effects rack and 16 Modern Synths presets. Velocity control, the Prism visualizer, red-heart favourites, a more realistic Concert Grand, and the piano pedal now releases properly.",
+  "update": "https://github.com/koderking25/pocketverse-updates/releases/download/v2.1.0/Pocketverse-Update-2.1.0.pkg",
+  "updateSha256": "85eab9f52159339095cdbdd10ce7362837bb03817288fd710cb9445e756e4a6f",
+  "updateSize": 46894356,
   "installer": "https://github.com/koderking25/pocketverse-updates/releases/download/installer/Pocketverse-Installer.pkg"
 }
